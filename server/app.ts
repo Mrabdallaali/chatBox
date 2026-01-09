@@ -22,6 +22,7 @@ const io = new Server(httpServer, {
   },
 });
 
+
 await DBconnection();
 
 app.use(express.urlencoded({ extended: true }));
@@ -42,16 +43,21 @@ app.get('/ping', (req, res) => {
   res.status(200).send('Henlo');
 });
 
+// set up routes
 app.use('/', chatRoute);
 // app.use("/messages", chatRoute);
 
 // set up socket events
 // all express routes should work the same... i hope
 
+
+// handle unknown routes
 app.use((req, res, next) => {
   res.status(404).json({ err: 'unknown route' });
 });
 
+
+// global error handler
 app.use((err: any, req: Request, res: Response, next: NextFunction) => {
   const defaultErr = {
     log: 'Express error handler caught unknown middleware error',
