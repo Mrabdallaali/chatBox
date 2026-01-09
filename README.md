@@ -56,10 +56,11 @@ This project was built on a full-stack Javascript evironment.Below is an overvie
 
 ### Contributions
 
-- 🍀 Manny
-- ⛈️ Stormi
-- ⚡  Edward
-- 🐾 Delilah
+- Manny
+- Stormi
+- Edward
+- Delilah
+- Ali
 
 
 ### Quick Pitch
