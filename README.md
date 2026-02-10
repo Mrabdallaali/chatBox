@@ -61,6 +61,7 @@ This project was built on a full-stack Javascript evironment.Below is an overvie
 - Edward
 - Delilah
 - Ali
+- Martin
 
 
 ### Quick Pitch
